@@ -8,10 +8,13 @@ Every merge from `dev` into `main` is a release with its own version tag.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-29
+
 ### Added
 
 - Car theory exam page: which language you take the exam in (English, extra time, interpreter rules) (#73).
 - Information pages end with links to prices, the expats page and the trial lesson (#73).
+- Changelog and a pull request template based on the DevRec standard (#74, #75).
 
 ### Changed
 
@@ -53,5 +56,6 @@ First tagged release. It covers everything that went live since the first releas
 - Check mark size and promo line on the package cards (#62).
 - Accessible names of the language and menu buttons, and the contrast issues found by axe (#70).
 
-[Unreleased]: https://github.com/Recss68/rijschool-all-drive/compare/v1.0.0...dev
+[Unreleased]: https://github.com/Recss68/rijschool-all-drive/compare/v1.1.0...dev
+[1.1.0]: https://github.com/Recss68/rijschool-all-drive/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Recss68/rijschool-all-drive/releases/tag/v1.0.0
