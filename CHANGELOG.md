@@ -15,6 +15,7 @@ Every merge from `dev` into `main` is a release with its own version tag.
 
 ### Changed
 
+- Cookie consent also covers Google Ads measurement (Consent Mode v2: `ad_storage` and `ad_user_data` granted on accept, `ad_personalization` always denied); banner and privacy statement updated, earlier visitors are asked again.
 - Amsterdam page title starts with "Rijschool Amsterdam", like the other city pages (#73).
 
 ### Fixed
