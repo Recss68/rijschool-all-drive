@@ -15,11 +15,14 @@ Every merge from `dev` into `main` is a release with its own version tag.
 
 ### Changed
 
-- Cookie consent also covers Google Ads measurement (Consent Mode v2: `ad_storage` and `ad_user_data` granted on accept, `ad_personalization` always denied); banner and privacy statement updated, earlier visitors are asked again.
+- Cookie consent also covers Google Ads measurement (Consent Mode v2: `ad_storage` and `ad_user_data` granted on accept, `ad_personalization` always denied); banner and privacy statement updated, earlier visitors are asked again (#78).
+- The business address (as on the Google Business Profile) is shown small in the footer and added to the structured data and llms.txt (#79).
 - Amsterdam page title starts with "Rijschool Amsterdam", like the other city pages (#73).
 
 ### Fixed
 
+- Review score on the site and in the structured data matches the Google Business Profile again (4.8 from 25 reviews), with a decimal comma in Dutch (#77).
+- Footer bottom lines no longer overlap when they wrap on small screens (#79).
 - Applying for your licence: the CBR deadlines (1 year health statement, 3 years proficiency statement) replace the incorrect 1.5 years (#73).
 
 ## [1.0.0] - 2026-11-25

@@ -16,8 +16,17 @@ export const business = {
 	phone: '+31627824428',
 	phoneDisplay: '+31 6 27824428',
 	whatsappUrl: 'https://wa.me/31627824428',
-	// Service-area business: no street address on the site or in schema, only the region
-	area: { locality: 'Amsterdam', region: 'Noord-Holland', country: 'NL' },
+	// Service-area business: lessons start at the student's pickup address. The business address
+	// is the one on the Google Business Profile; the site only shows it small in the footer
+	// (client's choice, 2026-11-29). Spelling and coordinates from the BAG via PDOK.
+	area: {
+		street: 'P. Lieftinckstraat 33',
+		postcode: '1067 VW',
+		locality: 'Amsterdam',
+		region: 'Noord-Holland',
+		country: 'NL',
+		geo: { latitude: 52.38083858, longitude: 4.79309968 },
+	},
 	googleBusinessUrl: 'https://maps.app.goo.gl/J3xUMiU4sVrXCfJZ8',
 	kvkUrl: 'https://www.kvk.nl/zoeken/?source=all&q=87274825',
 
@@ -66,10 +75,11 @@ export const business = {
 	// Example: { value: 85, period: '2025', firstAttempt: true, url: 'https://www.cbr.nl/...' }
 	passRate: null,
 
-	// Review score. Example: { rating: 4.9, count: 32, source: 'Google', url: 'https://g.page/...' }
+	// Review score as shown on the Google Business Profile (checked 2026-11-26).
+	// Update it when the profile changes; the site must never show a higher score than Google.
 	reviews: {
-		rating: 5,
-		count: 21,
+		rating: 4.8,
+		count: 25,
 		source: 'Google',
 		url: 'https://maps.app.goo.gl/J3xUMiU4sVrXCfJZ8',
 	},
