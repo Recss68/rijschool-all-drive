@@ -137,7 +137,12 @@
 
 		<div class="footer-bottom">
 			<p>{m.footer_rights()}</p>
-			<p>{m.footer_kvk({ kvk: business.kvk })}</p>
+			<p>
+				{m.footer_kvk({ kvk: business.kvk })} ·
+				<span class="address" translate="no"
+					>{business.area.street}, {business.area.postcode} {business.area.locality}</span
+				>
+			</p>
 			<p>
 				<button type="button" class="cookie-settings" onclick={openConsentSettings}>
 					{m.cookie_settings()}
@@ -228,9 +233,16 @@
 			border-top: 1px solid var(--c-text);
 			text-align: center;
 			padding: var(--space-10) 0 var(--space-6) 0;
-			line-height: var(--space-2);
+			line-height: 1.5;
+			p {
+				margin: var(--space-1) 0;
+			}
 			a {
 				font-weight: var(--fw-bold);
+			}
+			/* on narrow screens the line breaks after the KvK number, not inside the address */
+			.address {
+				white-space: nowrap;
 			}
 		}
 		@media (min-width: 1024px) {

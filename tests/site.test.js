@@ -210,6 +210,8 @@ describe('service area', () => {
 			expect(home.map((x) => x.t)).toContain(t);
 		const org = home.find((x) => x.t === 'DrivingSchool').j;
 		expect(org.aggregateRating.ratingValue).toBe(5);
+		expect(org.address.streetAddress).toBe('P. Lieftinckstraat 33');
+		expect(org.address.postalCode).toBe('1067 VW');
 		expect(org.hasMap).toMatch(/^https:\/\//);
 		expect((await types('/over-ons')).map((x) => x.t)).toContain('AboutPage');
 		const info = (await types('/theorie-examen-auto')).find((x) => x.t === 'Article');

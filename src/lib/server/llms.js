@@ -41,6 +41,7 @@ export function buildLlms() {
 ${business.name} is a service-area business: instructors pick students up at home, school or work and drop them off after every lesson. Every student has one dedicated instructor. The lesson car is a modern car with dual controls. Evening and Saturday lessons are possible by arrangement. There is guidance for driving anxiety and towards a CBR fear of failure exam (faalangstexamen), an intensive course (spoedcursus, price on request), refresher courses for licence holders (opfriscursus) and driving assessments for licence renewal (rijtest, price on request).
 
 - KvK (Dutch Chamber of Commerce): ${business.kvk}
+- Address: ${business.area.street}, ${business.area.postcode} ${business.area.locality} (no lessons start here: the instructor picks you up)
 - Phone: ${business.phoneDisplay}
 - WhatsApp: ${business.whatsappUrl}
 - Email: ${business.email}

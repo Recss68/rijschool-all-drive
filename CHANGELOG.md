@@ -15,10 +15,12 @@ Every merge from `dev` into `main` is a release with its own version tag.
 
 ### Changed
 
+- The business address (as on the Google Business Profile) is shown small in the footer and added to the structured data and llms.txt.
 - Amsterdam page title starts with "Rijschool Amsterdam", like the other city pages (#73).
 
 ### Fixed
 
+- Footer bottom lines no longer overlap when they wrap on small screens.
 - Applying for your licence: the CBR deadlines (1 year health statement, 3 years proficiency statement) replace the incorrect 1.5 years (#73).
 
 ## [1.0.0] - 2026-11-25

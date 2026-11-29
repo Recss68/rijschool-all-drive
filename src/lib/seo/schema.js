@@ -39,10 +39,13 @@ export function organization() {
 		currenciesAccepted: 'EUR',
 		address: {
 			'@type': 'PostalAddress',
+			streetAddress: area.street,
+			postalCode: area.postcode,
 			addressLocality: area.locality,
 			addressRegion: area.region,
 			addressCountry: area.country,
 		},
+		geo: { '@type': 'GeoCoordinates', ...area.geo },
 		areaServed: cities.map(city),
 		openingHoursSpecification: {
 			'@type': 'OpeningHoursSpecification',
