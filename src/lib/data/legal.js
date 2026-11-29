@@ -5,6 +5,8 @@
 import { business } from './business.js';
 
 export const legalLastUpdated = '2026-10-21';
+// The privacy statement changes more often (cookies, processors) than the terms.
+export const privacyLastUpdated = '2026-11-29';
 
 const { name, kvk, email, phoneDisplay, prices, policies, trialLesson } = business;
 
@@ -50,7 +52,7 @@ export const privacy = {
 				'Onze hosting- en e-mailprovider, die de website en berichten via het contactformulier voor ons verwerkt.',
 				'WhatsApp (Meta), als je ervoor kiest om via WhatsApp contact met ons op te nemen.',
 				'Elfsight, dat de Google-reviews op onze website toont. Bij het laden hiervan ontvangt Elfsight technische gegevens zoals je IP-adres.',
-				'Google (Google Analytics), alleen als je daar toestemming voor geeft in de cookiebanner.',
+				'Google (Google Analytics en Google Ads), alleen als je daar toestemming voor geeft in de cookiebanner.',
 				'Telegram, waarmee onze instructeur direct een melding op zijn telefoon krijgt als je een formulier verstuurt. Die melding bevat je naam, telefoonnummer, e-mailadres en je keuzes of een deel van je bericht.',
 				'Cloudflare (Turnstile), dat bij onze formulieren controleert of je geen spambot bent. Daarvoor ontvangt Cloudflare technische gegevens zoals je IP-adres en browserkenmerken. Turnstile gebruikt deze alleen voor de beveiligingscheck.',
 			],
@@ -67,7 +69,8 @@ export const privacy = {
 			heading: '6. Cookies',
 			paragraphs: [
 				'We meten op twee manieren hoe de website wordt gebruikt. Vercel Web Analytics werkt zonder cookies en zonder gegevens waarmee je persoonlijk herkenbaar bent.',
-				'Daarnaast gebruiken we Google Analytics, maar alleen als je daar in de cookiebanner toestemming voor geeft. Google plaatst dan analytische cookies (beginnend met _ga) en ontvangt gegevens over je bezoek, zoals de pagina’s die je bekijkt en een ingekort IP-adres. We delen geen gegevens voor advertenties. Je kunt je keuze altijd wijzigen via “Cookie-instellingen” onderaan elke pagina.',
+				'Daarnaast gebruiken we Google Analytics, maar alleen als je daar in de cookiebanner toestemming voor geeft. Google plaatst dan analytische cookies (beginnend met _ga) en ontvangt gegevens over je bezoek, zoals de pagina’s die je bekijkt en een ingekort IP-adres. Je kunt je keuze altijd wijzigen via “Cookie-instellingen” onderaan elke pagina.',
+				'Adverteren we via Google Ads, dan meet Google met dezelfde toestemming ook of een bezoek via een advertentie tot een aanvraag leidt. Daarvoor kan Google advertentiecookies plaatsen (beginnend met _gcl). We gebruiken je gegevens niet voor gepersonaliseerde advertenties of remarketing.',
 				'Accepteer je cookies, dan onthoudt je browser tijdens je bezoek ook hoe je op onze website bent gekomen: de website waar je vandaan kwam, campagnegegevens in de link en de eerste pagina die je bekeek. Dit staat in de sessieopslag van je browser, wordt alleen naar ons verstuurd als je zelf een formulier verstuurt en wordt gewist zodra je je browser sluit of je toestemming intrekt. Accepteer je geen cookies, dan houden we dit niet bij; in het formulier kun je dan zelf aangeven hoe je ons hebt gevonden.',
 				'De reviewwidget van Elfsight wordt van een externe server geladen. Elfsight kan daarbij eigen cookies plaatsen; zie hiervoor het privacybeleid van Elfsight.',
 			],
@@ -135,7 +138,7 @@ export const privacy = {
 				'Our hosting and email provider, which processes the website and contact form messages for us.',
 				'WhatsApp (Meta), if you choose to contact us through WhatsApp.',
 				'Elfsight, which shows the Google reviews on our website. When this loads, Elfsight receives technical data such as your IP address.',
-				'Google (Google Analytics), only if you agree in the cookie banner.',
+				'Google (Google Analytics and Google Ads), only if you agree in the cookie banner.',
 				'Telegram, which gives our instructor an instant notification on his phone when you submit a form. The notification contains your name, phone number, email address and your choices or part of your message.',
 				'Cloudflare (Turnstile), which checks on our forms that you are not a spam bot. For this, Cloudflare receives technical data such as your IP address and browser characteristics. Turnstile only uses these for the security check.',
 			],
@@ -152,7 +155,8 @@ export const privacy = {
 			heading: '6. Cookies',
 			paragraphs: [
 				'We measure how the website is used in two ways. Vercel Web Analytics works without cookies and without data that identifies you personally.',
-				'We also use Google Analytics, but only if you agree in the cookie banner. Google then places analytics cookies (starting with _ga) and receives data about your visit, such as the pages you view and a shortened IP address. We do not share data for advertising. You can change your choice at any time via “Cookie settings” at the bottom of every page.',
+				'We also use Google Analytics, but only if you agree in the cookie banner. Google then places analytics cookies (starting with _ga) and receives data about your visit, such as the pages you view and a shortened IP address. You can change your choice at any time via “Cookie settings” at the bottom of every page.',
+				'If we advertise via Google Ads, the same consent lets Google measure whether a visit from an ad leads to an enquiry. Google may place advertising cookies for this (starting with _gcl). We do not use your data for personalised ads or remarketing.',
 				'If you accept cookies, your browser also remembers during your visit how you arrived at our website: the website you came from, campaign details in the link and the first page you viewed. This is kept in your browser’s session storage, is only sent to us when you submit a form yourself, and is deleted when you close your browser or withdraw your consent. If you do not accept cookies, we do not keep track of this; you can tell us how you found us in the form instead.',
 				"The Elfsight review widget is loaded from an external server. Elfsight may place its own cookies; see Elfsight's privacy policy.",
 			],

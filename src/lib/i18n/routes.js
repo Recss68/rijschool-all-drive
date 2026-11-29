@@ -13,7 +13,7 @@ export const staticRoutes = [
 	{ nl: '/over-ons', en: '/en/about-us', updated: '2026-10-14' },
 	{ nl: '/contact', en: '/en/contact', updated: '2026-10-14' },
 	{ nl: '/werkgebied', en: '/en/service-area', updated: '2026-10-14' },
-	{ nl: '/privacy', en: '/en/privacy', updated: '2026-10-21' },
+	{ nl: '/privacy', en: '/en/privacy', updated: '2026-11-29' },
 	{ nl: '/algemene-voorwaarden', en: '/en/terms-and-conditions', updated: '2026-10-14' },
 	// sign-up form: reachable, but not indexed and not in the sitemap
 	{ nl: '/aanmelden', en: '/en/sign-up', updated: '2026-10-14', noindex: true },

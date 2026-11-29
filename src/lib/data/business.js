@@ -90,7 +90,8 @@ export const business = {
 		tiktok: 'https://www.tiktok.com/@rijschool.alldrive',
 	},
 
-	// Google Analytics 4. Only loaded after the visitor accepts analytics cookies (Consent Mode v2, basic).
+	// Google Analytics 4. Only loaded after the visitor accepts cookies (Consent Mode v2, basic).
+	// Google Ads conversions are imported from the GA4 key events, so there is no separate Ads tag.
 	analytics: { ga4Id: 'G-5Z3YST09YC' },
 
 	// Running promotion: free official CBR interim test (TTT) with every lesson package.
