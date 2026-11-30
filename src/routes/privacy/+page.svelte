@@ -9,12 +9,12 @@
 	<p>{m.privacy_hero_text()}</p>
 </section>
 
-<ArticleSection articles={pickByLocale(privacy)} updated={legalLastUpdated} />
+<ArticleSection articles={pickByLocale(privacy)} updated={privacyLastUpdated} />
 
 <script>
 	import { breadcrumbs } from '$lib/seo/schema.js';
 	import { ArticleSection, Seo } from '$lib';
 	import { pickByLocale } from '$lib/utils/get-localized-data';
-	import { privacy, legalLastUpdated } from '$lib/data/legal.js';
+	import { privacy, privacyLastUpdated } from '$lib/data/legal.js';
 	import { m } from '$lib/paraglide/messages.js';
 </script>

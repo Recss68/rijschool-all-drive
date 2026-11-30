@@ -1,5 +1,5 @@
 <!--
-	Cookie choice for Google Analytics. Not a wall: the page stays usable and the banner only
+	Cookie choice for Google Analytics and Google Ads measurement. Not a wall: the page stays usable and the banner only
 	renders in the browser, so crawlers never see it. Accept and decline are equally prominent.
 -->
 <!-- waits until the first-visit language question is answered -->

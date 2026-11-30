@@ -77,6 +77,17 @@ describe('services and information pages', () => {
 		expect(JSON.stringify(nl)).toContain('geen officieel examen');
 		expect(JSON.stringify(en)).toContain('not an official exam');
 	});
+
+	it('internal links in information pages point to existing pages', () => {
+		const internal = infoPages
+			.flatMap((p) => [...p.nl.articles, ...p.en.articles])
+			.flatMap((a) => a.links ?? [])
+			.filter((l) => l.href.startsWith('/'));
+		expect(internal.length).toBeGreaterThan(0);
+		for (const { href } of internal) {
+			expect(staticRoutes.map((r) => r.nl)).toContain(href);
+		}
+	});
 });
 
 describe('privacy', () => {
@@ -86,13 +97,13 @@ describe('privacy', () => {
 			if (name === 'paraglide') return [];
 			return statSync(path).isDirectory() ? files(path) : [path];
 		});
-	const source = [...files('src'), 'messages/nl.json', 'messages/en.json']
-		.filter((f) => /\.(js|svelte|json)$/.test(f) && !f.endsWith('.test.js'))
-		.map((f) => readFileSync(f, 'utf8'))
-		.join('\n');
+	const sources = [...files('src'), 'messages/nl.json', 'messages/en.json'].filter(
+		(f) => /\.(js|svelte|json)$/.test(f) && !f.endsWith('.test.js')
+	);
 
-	it('does not publish a street address (service-area business)', () => {
-		expect(source).not.toMatch(/Lieftinck|1067\s?VW/i);
+	it('keeps the business address in business.js only (shown small in the footer)', () => {
+		const withAddress = sources.filter((f) => /Lieftinck|1067\s?VW/i.test(readFileSync(f, 'utf8')));
+		expect(withAddress).toEqual([join('src', 'lib', 'data', 'business.js')]);
 	});
 
 	it('only names the head instructor', () => {
