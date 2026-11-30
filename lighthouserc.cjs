@@ -17,8 +17,11 @@ module.exports = {
 		collect: {
 			startServerCommand: `npm run preview -- --port ${port} --strictPort`,
 			startServerReadyPattern: 'Local',
-			// one page per template: home, prices, city, service, info, sign-up form
+			// one page per template: home, prices, city, service, info, sign-up form.
+			// The first runs of a job land on a runner that is still busy (CPU benchmark about 480
+			// instead of about 3000), so a throwaway warm-up page goes first and is not asserted.
 			url: [
+				`${base}/?warm-up`,
 				`${base}/`,
 				`${base}/en/prices`,
 				`${base}/rijschool-amsterdam`,
@@ -31,7 +34,7 @@ module.exports = {
 		},
 		assert: {
 			assertMatrix: [
-				{ matchingUrlPattern: '^(?!.*/aanmelden).*$', assertions: allCategories },
+				{ matchingUrlPattern: '^(?!.*(/aanmelden|warm-up)).*$', assertions: allCategories },
 				{
 					// the sign-up form is noindex on purpose, so its SEO score is left out
 					matchingUrlPattern: '/aanmelden',
