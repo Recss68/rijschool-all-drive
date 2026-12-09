@@ -12,7 +12,7 @@ export const languageChoice = $state({ open: false });
 /** Opens the question on a first visit. */
 export function initLanguageChoice() {
 	if (navigator.webdriver || BOT.test(navigator.userAgent)) return;
-	let stored = null;
+	let stored;
 	try {
 		stored = localStorage.getItem(KEY);
 	} catch {

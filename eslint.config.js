@@ -22,6 +22,11 @@ const gitignorePath = path.resolve(import.meta.dirname, '.gitignore');
 		languageOptions: { parserOptions: { svelteConfig } },
 	},
 	{
+		// ESLint 10 does not see variables that are only read in the Svelte markup
+		files: ['**/*.svelte'],
+		rules: { 'no-useless-assignment': 'off' },
+	},
+	{
 		rules: {
 			'svelte/no-navigation-without-resolve': 'off',
 		},
