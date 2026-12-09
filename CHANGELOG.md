@@ -8,9 +8,15 @@ Every merge from `dev` into `main` is a release with its own version tag.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-09
+
+### Changed
+
+- The Lighthouse check in CI starts with a warm-up page and keeps its reports as a build artifact, so a busy runner no longer fails a pull request (#82).
+
 ### Removed
 
-- The limited-time offer of a free CBR interim test: hero badge, pop-up, package lines, table column and the notes on the prices page and in llms.txt. The interim test itself stays as a single rate and in the Plus packages.
+- The limited-time offer of a free CBR interim test: hero badge, pop-up, package lines, table column and the notes on the prices page and in llms.txt. The interim test itself stays as a single rate and in the Plus packages (#85).
 
 ## [1.1.0] - 2026-11-29
 
@@ -60,6 +66,7 @@ First tagged release. It covers everything that went live since the first releas
 - Check mark size and promo line on the package cards (#62).
 - Accessible names of the language and menu buttons, and the contrast issues found by axe (#70).
 
-[Unreleased]: https://github.com/Recss68/rijschool-all-drive/compare/v1.1.0...dev
+[Unreleased]: https://github.com/Recss68/rijschool-all-drive/compare/v1.2.0...dev
+[1.2.0]: https://github.com/Recss68/rijschool-all-drive/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/Recss68/rijschool-all-drive/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Recss68/rijschool-all-drive/releases/tag/v1.0.0
