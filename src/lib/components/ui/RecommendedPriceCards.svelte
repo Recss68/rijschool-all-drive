@@ -69,8 +69,6 @@
 	function features(pkg) {
 		const { policies, prices } = business;
 		return [
-			business.promoFreeInterimExam &&
-				m.recommended_feature_promo({ price: formatEuro(prices.interimExam) }),
 			m.recommended_feature_lessons({ count: pkg.lessons }),
 			pkg.includesExam && m.recommended_feature_exam(),
 			pkg.includesExam && policies.examCarIncluded && m.recommended_feature_exam_car(),

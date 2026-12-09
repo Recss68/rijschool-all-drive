@@ -11,10 +11,7 @@ export function singleRateRows() {
 		trialLesson: [m.rate_trial(), m.rate_trial_detail()],
 		lesson: [m.rate_hour(), m.rate_hour_detail()],
 		singleLesson: [m.rate_lesson(), m.rate_lesson_detail({ price: hourly })],
-		interimExam: [
-			m.rate_interim_exam(),
-			business.promoFreeInterimExam ? m.rate_interim_promo_detail() : '',
-		],
+		interimExam: [m.rate_interim_exam(), ''],
 		exam: [m.rate_exam(), ''],
 		fearOfFailureExam: [m.rate_fear_exam(), ''],
 		bnor: [m.rate_bnor(), m.rate_bnor_detail()],
@@ -33,8 +30,5 @@ export const singleRateNames = () =>
 		singleRateRows().map(({ id, label, detail }) => [id, detail ? `${label}, ${detail}` : label])
 	);
 
-/** The note under the table: free trial lesson and promo only with a package. */
-export const packageOnlyNote = () =>
-	business.promoFreeInterimExam
-		? m.rates_package_only_text()
-		: m.rates_package_only_text_no_promo();
+/** The note under the table: the trial lesson is only free with a package. */
+export const packageOnlyNote = () => m.rates_package_only_text();

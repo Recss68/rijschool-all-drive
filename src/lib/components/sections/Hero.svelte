@@ -3,11 +3,6 @@
 	<div class="section-inner">
 		<div class="parent-hero">
 			<div class="hero-grid-1 fadeInUp">
-				{#if business.promoFreeInterimExam}
-					<p class="promo">
-						{m.promo_interim_exam({ price: formatEuro(business.prices.interimExam) })}
-					</p>
-				{/if}
 				<span class="sub-title">
 					<svg viewBox="0 0 24 24" width="15" aria-hidden="true" class="icon">
 						<path
@@ -116,7 +111,6 @@
 	import { m } from '$lib/paraglide/messages.js';
 	import { business } from '$lib/data/business.js';
 	import TrialFacts from '$lib/components/ui/TrialFacts.svelte';
-	import { formatEuro } from '$lib/utils/format-euro';
 	import { formatRating } from '$lib/utils/format-rating';
 	import { passRateNote } from '$lib/utils/pass-rate';
 
@@ -214,16 +208,6 @@
 				color: inherit;
 				text-decoration: none;
 			}
-		}
-		.promo {
-			margin: 0 0 var(--space-4);
-			display: inline-block;
-			background-color: var(--c-yellow);
-			color: var(--c-navy-900);
-			font-weight: var(--fw-semibold);
-			font-size: var(--fs-label-s-mobile);
-			padding: var(--space-2) var(--space-4);
-			border-radius: var(--radius-soft);
 		}
 		.stat-source {
 			margin-top: var(--space-3);
