@@ -7,9 +7,6 @@
 				<th scope="col">{m.table_package()}</th>
 				<th scope="col">{m.table_lessons()}</th>
 				<th scope="col">{m.table_exam()}</th>
-				{#if business.promoFreeInterimExam}
-					<th scope="col">{m.table_promo()}</th>
-				{/if}
 				<th scope="col">{m.table_price()}</th>
 			</tr>
 		</thead>
@@ -19,9 +16,6 @@
 					<th scope="row">{pkg.title}</th>
 					<td>{m.table_lessons_value({ count: pkg.lessons })}</td>
 					<td>{pkg.includesExam ? m.table_yes() : m.table_no()}</td>
-					{#if business.promoFreeInterimExam}
-						<td>{m.table_yes()}</td>
-					{/if}
 					<td class="price">{formatEuro(pkg.price)}</td>
 				</tr>
 			{/each}
@@ -30,14 +24,6 @@
 </div>
 <p class="table-note">
 	{m.table_extra_lesson({ price: formatEuro(business.prices.lesson) })}
-	{#if business.promoFreeInterimExam}
-		{business.promoEndDate
-			? m.table_promo_until({
-					price: formatEuro(business.prices.interimExam),
-					date: formatDate(business.promoEndDate),
-				})
-			: m.table_promo_note({ price: formatEuro(business.prices.interimExam) })}
-	{/if}
 </p>
 <p class="table-note updated">
 	{m.prices_updated({ date: formatDate(business.pricesUpdated) })}
