@@ -108,8 +108,6 @@ function home() {
 	return [
 		`# ${htmlToMd(m.hero_title())}`,
 		`${m.hero_subtitle()} ${m.hero_areas({ places: placeList() })}`,
-		business.promoFreeInterimExam &&
-			`**${m.promo_interim_exam({ price: formatEuro(business.prices.interimExam) })}**`,
 		list([
 			m.city_fact_types(),
 			m.city_fact_languages(),
@@ -185,8 +183,6 @@ function prices() {
 		ratesMd(),
 		`## ${m.prijzen_terms_heading()}`,
 		list([
-			business.promoFreeInterimExam &&
-				m.prijzen_term_promo({ price: formatEuro(business.prices.interimExam) }),
 			m.prijzen_term_extra_lesson({ price: formatEuro(business.prices.lesson) }),
 			m.prijzen_term_exam({ price: formatEuro(business.prices.exam) }),
 			m.prijzen_term_trial({ price: formatEuro(business.prices.trialLesson) }),

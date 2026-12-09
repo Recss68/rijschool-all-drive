@@ -8,6 +8,10 @@ Every merge from `dev` into `main` is a release with its own version tag.
 
 ## [Unreleased]
 
+### Removed
+
+- The limited-time offer of a free CBR interim test: hero badge, pop-up, package lines, table column and the notes on the prices page and in llms.txt. The interim test itself stays as a single rate and in the Plus packages.
+
 ## [1.1.0] - 2026-11-29
 
 ### Added

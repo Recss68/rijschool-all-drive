@@ -185,8 +185,6 @@
 	// Only confirmed policies are listed (see $lib/data/business.js)
 	const priceTerms = [
 		m.lesson_duration_note(),
-		business.promoFreeInterimExam &&
-			m.prijzen_term_promo({ price: formatEuro(prices.interimExam) }),
 		m.prijzen_term_extra_lesson({ price: formatEuro(prices.lesson) }),
 		m.prijzen_term_exam({ price: formatEuro(prices.exam) }),
 		business.trialLesson.freeWithPackage &&

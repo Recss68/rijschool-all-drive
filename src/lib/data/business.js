@@ -94,11 +94,6 @@ export const business = {
 	// Google Ads conversions are imported from the GA4 key events, so there is no separate Ads tag.
 	analytics: { ga4Id: 'G-5Z3YST09YC' },
 
-	// Running promotion: free official CBR interim test (TTT) with every lesson package.
-	// Set to false when the promotion ends; the hero badge and card line disappear.
-	promoFreeInterimExam: true,
-	promoEndDate: null, // TODO: set an ISO date (e.g. '2026-12-31') as soon as the end date is known
-
 	trialLesson: {
 		freeWithPackage: true, // the trial lesson is only free when a package is bought
 		minutes: null, // e.g. 60
